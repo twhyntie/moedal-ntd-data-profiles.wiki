@@ -65,3 +65,21 @@ Firstly, mark the outsides of the **rings** you can see. Place the mouse pointer
 Repeat this for each **ring** you can see in the image. If you make a mistake, you can move the circle by dragging it with the mouse pointer or your finger. You can also delete a circle by clicking/tapping the cross at the top-right of the circle.
 
 Remember, you should only circle **rings** that are _complete_ (i.e. you can see all of the circle), _circular_ (i.e. not too squashed), and contain a _circular white region_ (which you will mark in the next task).
+
+###Inner ring marking
+
+_Use the **Inner ring marker** tool (green circle) to mark out the inside of each **ring** you can see in the scan. These should be placed _within the red circles_ you have just drawn._
+
+* Inner ring marker
+
+**Need some help?**
+
+Now mark the _insides_ of the **rings** you can see - the white regions within the red circles you have just marked. Place the mouse pointer or your finger (on touch-screen devices) at where you think the centre of the inside of the **ring** is, then click and drag it to where the dark part of the ring begins. You should see a _green circle_ drawn around the inside of the ring like in the image below.
+
+![Marking the inside of a ring.](https://panoptes-uploads.zooniverse.org/production/project_attached_image/4b4fe50e-4ed4-4820-81f0-c2e1bd68ad2b.png)
+
+Note that the inner circle _does not have to be in the centre of the ring_. Off-centre inner rings indicate that the heavily ionising particle hit the plastic at an angle, so this is really useful information!
+
+Add a circle for each **ring** you identified in the image. If you make a mistake, you can move the green circle by dragging it with the mouse pointer or your finger. You can also delete a circle by clicking/tapping the cross at the top-right of the circle.
+
+Remember, you should only place a circle in the **rings** you have previously marked.
