@@ -31,3 +31,37 @@ You will then need to answer three questions about the blob you have marked in t
 Repeat this for each **blob** you can see in the image. If you make a mistake, you can move the circle by dragging it with the mouse pointer or your finger. You can also delete a circle by clicking/tapping the cross at the top-right of the circle.
 
 If a **blob** touches the _edge of the image_, either create a circle as normal (from what would be the centre of the blob) or create a circle elsewhere on the image and move it into the correct place.
+
+
+##Rings
+
+###Are there any rings?
+
+_Can you see any **rings** in the scan image?_
+
+* Yes.
+* No.
+
+**Need some help?**
+
+**Rings** - circular crater-like structures in the image - also indicate that a heavily ionising particle has passed through the plastic of the Nuclear Track Detector (NTD), like blobs do. However, a **ring** indicates that the chemical etching has gone all the way through the plastic. We therefore have to classify these in a slightly different way to the blobs. An example ring is shown in the image below.
+
+![An example ring.](https://panoptes-uploads.zooniverse.org/production/project_attached_image/45176641-15a1-4463-a9a5-c9adc223e62f.png)
+
+You should only answer _Yes_ if the **rings** are circular, complete, and contain a clear white circular region in the centre. You will then be asked to mark the **rings** you can see.
+
+###Outer ring marking
+
+_Use the **Outer ring marker** tool (red circle) to mark out the outside of each **ring** you can see in the scan._
+
+* Outer ring marker
+
+**Need some help?**
+
+Firstly, mark the outsides of the **rings** you can see. Place the mouse pointer or your finger (on touch-screen devices) at where you think the centre of the outside of the **ring** is, then click and drag it to the edge of the **ring**. You should see a _red circle_ drawn around the outside of the ring like in the image below.
+
+![Marking the outside of a ring.](https://panoptes-uploads.zooniverse.org/production/project_attached_image/1b603c0a-d134-4a1d-952c-dbb127fbf945.png)
+
+Repeat this for each **ring** you can see in the image. If you make a mistake, you can move the circle by dragging it with the mouse pointer or your finger. You can also delete a circle by clicking/tapping the cross at the top-right of the circle.
+
+Remember, you should only circle **rings** that are _complete_ (i.e. you can see all of the circle), _circular_ (i.e. not too squashed), and contain a _circular white region_ (which you will mark in the next task).
